@@ -31,7 +31,7 @@
     "jsdom": "31.0.1",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "resolutions": {
     "@angular/build/vite": "7.3.5",
