@@ -34,10 +34,10 @@
     "vitest": "5.1.2"
   },
   "resolutions": {
-    "@angular/build/vite": "7.3.5",
+    "@angular/build/vite": "7.3.8",
     "vitest/vite": "8.0.16",
     "esbuild": "0.28.1",
     "@babel/core": "7.29.6",
-    "jsdom/undici": "7.28.0"
+    "jsdom/undici": "7.30.2"
   }
 }
