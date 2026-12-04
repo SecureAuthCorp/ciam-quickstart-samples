@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "oidc-client-ts": "3.5.0",
-    "vue": "3.5.45"
+    "vue": "3.5.46"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "8.0.0",
@@ -23,8 +23,8 @@
     "happy-dom": "21.0.4",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
-    "vitest": "5.1.1",
+    "vite": "8.4.0",
+    "vitest": "5.1.2",
     "vue-tsc": "3.3.14"
   },
   "resolutions": {
