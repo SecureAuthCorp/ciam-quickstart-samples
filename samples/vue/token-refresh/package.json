@@ -28,6 +28,8 @@
     "vue-tsc": "3.3.14"
   },
   "resolutions": {
-    "vitest/vite": "8.0.16"
+    "vitest/vite": "8.0.16",
+    "minimatch@npm:^9.0.1": "11.0.10",
+    "minimatch@npm:^9.0.4": "11.0.10"
   }
 }
