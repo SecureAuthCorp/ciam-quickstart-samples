@@ -1008,7 +1008,7 @@ __metadata:
     prettier: "npm:3.8.3"
     react: "npm:19.2.3"
     react-native: "npm:0.85.3"
-    react-native-app-auth: "npm:8.4.0"
+    react-native-app-auth: "npm:9.1.0"
     react-native-config: "npm:1.6.1"
     react-native-safe-area-context: "npm:5.8.0"
     test-renderer: "npm:1.2.0"
@@ -6078,15 +6078,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native-app-auth@npm:8.4.0":
-  version: 8.4.0
-  resolution: "react-native-app-auth@npm:8.4.0"
+"react-native-app-auth@npm:9.1.0":
+  version: 9.1.0
+  resolution: "react-native-app-auth@npm:9.1.0"
   dependencies:
     invariant: "npm:2.2.4"
     react-native-base64: "npm:0.0.2"
   peerDependencies:
-    react-native: ">=0.63.0"
-  checksum: 10c0/fba496154b7f4fbb76ca51562ba8d1b6854e1012f1c553d7b6d2174dbce25ff4e5b148a9609500775e005a89a938fdc6144bb5b1ef0a41e55be9da4619bd5b83
+    react-native: ">=0.86.0"
+  checksum: 10c0/d0874276861681f768466bc2da0eb6313dfad95a9b43fa0592e19d4d2d5150803dc02c2ad4037df61302311a9386491d697c589ca17c12da4e8cac909c18cf6d
   languageName: node
   linkType: hard
 
