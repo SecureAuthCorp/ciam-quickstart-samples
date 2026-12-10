@@ -7,7 +7,9 @@
     <RootNamespace>LoginAuthCode</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.15" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.16" />
     <PackageReference Include="DotNetEnv" Version="3.2.0" />
+    <!-- Override transitive dep with vulnerable Microsoft.Bcl.Cryptography 10.0.2 (NU1903 / GHSA-jhxf-6qff-p2jg). -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
   </ItemGroup>
 </Project>
