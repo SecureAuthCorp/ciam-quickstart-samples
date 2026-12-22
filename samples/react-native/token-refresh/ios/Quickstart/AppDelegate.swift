@@ -60,10 +60,11 @@ class SceneDelegate: RCTDefaultReactNativeFactoryDelegate, UIWindowSceneDelegate
   // With scenes, redirect URLs arrive here instead of application(_:open:options:).
   func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
     guard
-      let url = URLContexts.first?.url,
-      let appDelegate = UIApplication.shared.delegate as? AppDelegate
+      let flow = (UIApplication.shared.delegate as? AppDelegate)?.authorizationFlowManagerDelegate
     else { return }
-    _ = appDelegate.authorizationFlowManagerDelegate?.resumeExternalUserAgentFlow(with: url)
+    for context in URLContexts where flow.resumeExternalUserAgentFlow(with: context.url) {
+      break
+    }
   }
 
   override func bundleURL() -> URL? {

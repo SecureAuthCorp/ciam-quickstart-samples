@@ -101,6 +101,7 @@ jobs:
           # number requires updating this hash; mismatch fails the workflow so we
           # never silently run a corrupted/poisoned download.
           CMDLINE_TOOLS_SHA256: 2d2d50857e4eb553af5a6dc3ad507a17adf43d115264b1afc116f95c92e5e258
+          ANDROID_DIR: ${{ matrix.android_dir }}
         run: |
           set -euo pipefail
           mkdir -p "$ANDROID_HOME/cmdline-tools"
@@ -123,8 +124,19 @@ jobs:
 
           # Accept licenses (sdkmanager errors out otherwise).
           printf 'y\n%.0s' $(seq 1 50) | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null
+          # React Native samples pin their SDK in android/build.gradle (ext block);
+          # the native Android samples build against SDK 36.
+          if [ -f "$ANDROID_DIR/../package.json" ]; then
+            SDK=$(sed -nE 's/^[[:space:]]*compileSdkVersion = ([0-9]+).*/\1/p' "$ANDROID_DIR/build.gradle")
+            BUILD_TOOLS=$(sed -nE 's/^[[:space:]]*buildToolsVersion = "([^"]+)".*/\1/p' "$ANDROID_DIR/build.gradle")
+          else
+            SDK=36
+            BUILD_TOOLS=36.0.0
+          fi
+          : "${SDK:?compileSdkVersion not found in $ANDROID_DIR/build.gradle}"
+          : "${BUILD_TOOLS:?buildToolsVersion not found in $ANDROID_DIR/build.gradle}"
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" \
-            "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+            "platform-tools" "platforms;android-$SDK" "build-tools;$BUILD_TOOLS"
 
       # React Native samples need their JS deps installed first so autolinking
       # can resolve native modules from node_modules. Detect by walking up to

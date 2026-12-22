@@ -4,7 +4,7 @@ Minimal React Native app demonstrating OIDC login using Authorization Code + PKC
 
 ## Prerequisites
 
-- Node 22.13+
+- Node 22.13+, 24.3+ or 26+ (the versions React Native 0.89 supports)
 - Yarn 4 (via Corepack: `corepack enable`)
 - For iOS: Xcode 16.1+, CocoaPods (`sudo gem install cocoapods` or `brew install cocoapods`)
 - For Android: JDK 17, Android Studio with SDK 37, an emulator or device

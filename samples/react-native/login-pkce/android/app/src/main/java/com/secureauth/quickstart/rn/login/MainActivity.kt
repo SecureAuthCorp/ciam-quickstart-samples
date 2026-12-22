@@ -12,10 +12,6 @@ class MainActivity : ReactActivity() {
    */
   override fun getMainComponentName(): String = "Quickstart"
 
-  /**
-   * Returns the instance of the [ReactActivityDelegate]. The New Architecture is always enabled
-   * from React Native 0.89, so [DefaultReactActivityDelegate] no longer takes a Fabric flag.
-   */
   override fun createReactActivityDelegate(): ReactActivityDelegate =
       DefaultReactActivityDelegate(this, mainComponentName)
 }
