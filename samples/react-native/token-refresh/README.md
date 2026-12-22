@@ -6,7 +6,7 @@ Minimal React Native app demonstrating OIDC token refresh using [`react-native-a
 
 - `offline_access` scope enabled on the client
 - `refresh_token` grant type enabled in workspace OAuth settings and in the application's Grant Types
-- Same toolchain as `login-pkce`: Node 22.11+, Yarn 4, Xcode 15+ / CocoaPods, Android Studio + JDK 17
+- Same toolchain as `login-pkce`: see its [prerequisites](../login-pkce/README.md#prerequisites)
 
 ## Setup
 
