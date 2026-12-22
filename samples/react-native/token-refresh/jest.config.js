@@ -1,5 +1,5 @@
 module.exports = {
-  preset: "react-native",
+  preset: "@react-native/jest-preset",
   setupFiles: ["<rootDir>/jest.setup.js"],
   testEnvironment: "node",
   // RN ships untranspiled ESM; let jest transform it via babel-jest
